@@ -1,0 +1,15 @@
+-- database: ./todo.db
+
+SELECT * FROM tasks;
+
+CREATE TABLE IF NOT EXISTS test1(
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    number INTEGER NOT NULL
+);
+
+
+INSERT INTO test1 (name, number)
+VALUES ('Ai', "0306") ;
+
+UPDATE test1 SET name = 'Nur' WHERE id = 1;
